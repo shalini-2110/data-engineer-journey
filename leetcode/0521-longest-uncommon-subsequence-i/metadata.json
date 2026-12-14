@@ -1,0 +1,50 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "521",
+  "title": "Longest Uncommon Subsequence I",
+  "slug": "longest-uncommon-subsequence-i",
+  "url": "https://leetcode.com/problems/longest-uncommon-subsequence-i/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "a = \"aba\", b = \"cdc\"",
+      "output": "3",
+      "explanation": "One longest uncommon subsequence is \"aba\" because \"aba\" is a subsequence of \"aba\" but not \"cdc\".\nNote that \"cdc\" is also a longest uncommon subsequence."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "a = \"aaa\", b = \"bbb\"",
+      "output": "3",
+      "explanation": "The longest uncommon subsequences are \"aaa\" and \"bbb\"."
+    },
+    {
+      "exampleNumber": 3,
+      "input": "a = \"aaa\", b = \"aaa\"",
+      "output": "-1",
+      "explanation": "Every subsequence of string a is also a subsequence of string b. Similarly, every subsequence of string b is also a subsequence of string a. So the answer would be -1."
+    }
+  ],
+  "constraints": [
+    "1 <= a.length, b.length <= 100",
+    "a and b consist of lower-case English letters."
+  ],
+  "followUp": null,
+  "hints": [
+    "Think very simple.",
+    "If `a == b`, the answer is -1.",
+    "Otherwise, the answer is the string `a` or the string `b`."
+  ],
+  "sampleTestCase": "\"aba\"\n\"cdc\"",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
