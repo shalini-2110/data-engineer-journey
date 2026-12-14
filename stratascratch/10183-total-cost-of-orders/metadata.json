@@ -1,0 +1,65 @@
+{
+  "platform": "stratascratch",
+  "problemNumber": "10183",
+  "title": "Total Cost Of Orders",
+  "slug": "total-cost-of-orders",
+  "url": "https://platform.stratascratch.com/coding/10183-total-cost-of-orders",
+  "difficulty": null,
+  "premium": null,
+  "company": null,
+  "category": "SQL",
+  "topics": [],
+  "tables": [],
+  "examples": [],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": null,
+  "expectedOutput": {
+    "columns": [
+      "id",
+      "first_name",
+      "sum"
+    ],
+    "data": [
+      [
+        "12",
+        "Eva",
+        "205"
+      ],
+      [
+        "3",
+        "Farida",
+        "440"
+      ],
+      [
+        "5",
+        "Henry",
+        "80"
+      ],
+      [
+        "7",
+        "Jill",
+        "535"
+      ],
+      [
+        "1",
+        "Mark",
+        "275"
+      ],
+      [
+        "15",
+        "Mia",
+        "540"
+      ],
+      [
+        "4",
+        "William",
+        "140"
+      ]
+    ]
+  },
+  "languages": [
+    "PostgreSQL"
+  ]
+}
