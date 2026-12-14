@@ -1,0 +1,45 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "522",
+  "title": "Longest Uncommon Subsequence II",
+  "slug": "longest-uncommon-subsequence-ii",
+  "url": "https://leetcode.com/problems/longest-uncommon-subsequence-ii/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Two Pointers",
+    "String",
+    "Sorting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "strs = [\"aba\",\"cdc\",\"eae\"]",
+      "output": "3",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "strs = [\"aaa\",\"aaa\",\"aa\"]",
+      "output": "-1",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "2 <= strs.length <= 50",
+    "1 <= strs[i].length <= 10",
+    "strs[i] consists of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "[\"aba\",\"cdc\",\"eae\"]",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
