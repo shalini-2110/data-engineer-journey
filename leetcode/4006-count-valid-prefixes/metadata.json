@@ -1,0 +1,44 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "4006",
+  "title": "Count Valid Prefixes",
+  "slug": "count-valid-prefixes",
+  "url": "https://leetcode.com/problems/count-valid-prefixes/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "String",
+    "Counting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"00101\"",
+      "output": "3",
+      "explanation": "The valid prefixes are:\n\n- \"0\": It is already an alternating string.\n\n- \"001\": It can be rearranged into \"010\", which is an alternating string.\n\n- \"00101\": It can be rearranged into \"01010\", which is an alternating string.\n\nThus, the answer is 3."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"101\"",
+      "output": "3",
+      "explanation": "All prefixes of s = \"101\" are already alternating strings. Thus, the answer is 3."
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 100",
+    "s consists only of '0' and '1'."
+  ],
+  "followUp": null,
+  "hints": [
+    "A binary string can be rearranged into an alternating string if the numbers of `'0'` and `'1'` differ by at most one.",
+    "Scan `s` from left to right, maintain the counts of both characters in the current prefix, and count the prefixes satisfying this condition."
+  ],
+  "sampleTestCase": "\"00101\"",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
