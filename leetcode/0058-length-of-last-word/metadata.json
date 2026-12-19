@@ -1,0 +1,47 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "58",
+  "title": "Length of Last Word",
+  "slug": "length-of-last-word",
+  "url": "https://leetcode.com/problems/length-of-last-word/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "String"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"Hello World\"",
+      "output": "5",
+      "explanation": "The last word is \"World\" with length 5."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"   fly me   to   the moon  \"",
+      "output": "4",
+      "explanation": "The last word is \"moon\" with length 4."
+    },
+    {
+      "exampleNumber": 3,
+      "input": "s = \"luffy is still joyboy\"",
+      "output": "6",
+      "explanation": "The last word is \"joyboy\" with length 6."
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 10^4",
+    "s consists of only English letters and spaces ' '.",
+    "There will be at least one word in s."
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "\"Hello World\"",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
