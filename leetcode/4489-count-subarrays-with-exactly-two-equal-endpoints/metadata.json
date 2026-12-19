@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "4489",
+  "title": "Count Subarrays With Exactly Two Equal Endpoints",
+  "slug": "count-subarrays-with-exactly-two-equal-endpoints",
+  "url": "https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/",
+  "difficulty": null,
+  "premium": null,
+  "company": null,
+  "category": "Python",
+  "topics": [],
+  "tables": [],
+  "examples": [],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": null,
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
