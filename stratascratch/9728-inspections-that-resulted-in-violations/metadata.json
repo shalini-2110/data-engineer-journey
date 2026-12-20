@@ -1,0 +1,43 @@
+{
+  "platform": "stratascratch",
+  "problemNumber": "9728",
+  "title": "Number of violations",
+  "slug": "inspections-that-resulted-in-violations",
+  "url": "https://platform.stratascratch.com/coding/9728-inspections-that-resulted-in-violations",
+  "difficulty": null,
+  "premium": null,
+  "company": null,
+  "category": "SQL",
+  "topics": [],
+  "tables": [
+    "violation_id"
+  ],
+  "examples": [],
+  "constraints": [],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": null,
+  "expectedOutput": {
+    "columns": [
+      "inspection_year",
+      "n_violations"
+    ],
+    "data": [
+      [
+        "2015",
+        "5"
+      ],
+      [
+        "2016",
+        "2"
+      ],
+      [
+        "2018",
+        "3"
+      ]
+    ]
+  },
+  "languages": [
+    "MySQL"
+  ]
+}
