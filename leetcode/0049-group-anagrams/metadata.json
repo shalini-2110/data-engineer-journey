@@ -1,0 +1,50 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "49",
+  "title": "Group Anagrams",
+  "slug": "group-anagrams",
+  "url": "https://leetcode.com/problems/group-anagrams/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Sorting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+      "output": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]",
+      "explanation": "- There is no string in strs that can be rearranged to form \"bat\".\n\n- The strings \"nat\" and \"tan\" are anagrams as they can be rearranged to form each other.\n\n- The strings \"ate\", \"eat\", and \"tea\" are anagrams as they can be rearranged to form each other."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "strs = [\"\"]",
+      "output": "[[\"\"]]",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 3,
+      "input": "strs = [\"a\"]",
+      "output": "[[\"a\"]]",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= strs.length <= 10^4",
+    "0 <= strs[i].length <= 100",
+    "strs[i] consists of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
