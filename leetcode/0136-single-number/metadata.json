@@ -1,0 +1,50 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "136",
+  "title": "Single Number",
+  "slug": "single-number",
+  "url": "https://leetcode.com/problems/single-number/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Array",
+    "Bit Manipulation"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "nums = [2,2,1]",
+      "output": "1",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "nums = [4,1,2,1,2]",
+      "output": "4",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 3,
+      "input": "nums = [1]",
+      "output": "1",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= nums.length <= 3 * 10^4",
+    "-3 * 10^4 <= nums[i] <= 3 * 10^4",
+    "Each element in the array appears twice except for one element which appears only once."
+  ],
+  "followUp": null,
+  "hints": [
+    "Think about the XOR (^) operator's property."
+  ],
+  "sampleTestCase": "[2,2,1]",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
