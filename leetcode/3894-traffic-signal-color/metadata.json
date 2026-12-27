@@ -1,0 +1,43 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "3894",
+  "title": "Traffic Signal Color",
+  "slug": "traffic-signal-color",
+  "url": "https://leetcode.com/problems/traffic-signal-color/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "timer = 60",
+      "output": "\"Red\"",
+      "explanation": "Since timer = 60, and 30 < timer <= 90, the answer is \"Red\"."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "timer = 5",
+      "output": "\"Invalid\"",
+      "explanation": "Since timer = 5, it does not satisfy any of the given conditions, the answer is \"Invalid\"."
+    }
+  ],
+  "constraints": [
+    "0 <= timer <= 1000"
+  ],
+  "followUp": null,
+  "hints": [
+    "Simulate as described"
+  ],
+  "sampleTestCase": "60",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
