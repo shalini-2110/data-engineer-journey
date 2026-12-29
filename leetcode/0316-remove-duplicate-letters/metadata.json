@@ -1,0 +1,46 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "316",
+  "title": "Remove Duplicate Letters",
+  "slug": "remove-duplicate-letters",
+  "url": "https://leetcode.com/problems/remove-duplicate-letters/",
+  "difficulty": "Medium",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "String",
+    "Stack",
+    "Greedy",
+    "Monotonic Stack"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "s = \"bcabc\"",
+      "output": "\"abc\"",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "s = \"cbacdcbc\"",
+      "output": "\"acdb\"",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= s.length <= 10^4",
+    "s consists of lowercase English letters.",
+    "Note: This question is the same as 1081: https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/"
+  ],
+  "followUp": null,
+  "hints": [
+    "Greedily try to add one missing character. How to check if adding some character will not cause problems ? Use bit-masks to check whether you will be able to complete the sub-sequence if you add the character at some index i."
+  ],
+  "sampleTestCase": "\"bcabc\"",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
