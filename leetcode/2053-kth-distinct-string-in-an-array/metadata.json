@@ -1,0 +1,52 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "2053",
+  "title": "Kth Distinct String in an Array",
+  "slug": "kth-distinct-string-in-an-array",
+  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "arr = [\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"], k = 2",
+      "output": "\"a\"",
+      "explanation": "The only distinct strings in arr are \"d\" and \"a\".\n\"d\" appears 1^st, so it is the 1^st distinct string.\n\"a\" appears 2^nd, so it is the 2^nd distinct string.\nSince k == 2, \"a\" is returned."
+    },
+    {
+      "exampleNumber": 2,
+      "input": "arr = [\"aaa\",\"aa\",\"a\"], k = 1",
+      "output": "\"aaa\"",
+      "explanation": "All strings in arr are distinct, so the 1^st string \"aaa\" is returned."
+    },
+    {
+      "exampleNumber": 3,
+      "input": "arr = [\"a\",\"b\",\"a\"], k = 3",
+      "output": "\"\"",
+      "explanation": "The only distinct string is \"b\". Since there are fewer than 3 distinct strings, we return an empty string \"\"."
+    }
+  ],
+  "constraints": [
+    "1 <= k <= arr.length <= 1000",
+    "1 <= arr[i].length <= 5",
+    "arr[i] consists of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [
+    "Try 'mapping' the strings to check if they are unique or not."
+  ],
+  "sampleTestCase": "[\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"]\n2",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
