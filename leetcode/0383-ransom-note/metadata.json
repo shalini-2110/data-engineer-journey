@@ -1,0 +1,48 @@
+{
+  "platform": "leetcode",
+  "problemNumber": "383",
+  "title": "Ransom Note",
+  "slug": "ransom-note",
+  "url": "https://leetcode.com/problems/ransom-note/",
+  "difficulty": "Easy",
+  "premium": false,
+  "company": null,
+  "category": "Python",
+  "topics": [
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "tables": [],
+  "examples": [
+    {
+      "exampleNumber": 1,
+      "input": "ransomNote = \"a\", magazine = \"b\"",
+      "output": "false",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 2,
+      "input": "ransomNote = \"aa\", magazine = \"ab\"",
+      "output": "false",
+      "explanation": null
+    },
+    {
+      "exampleNumber": 3,
+      "input": "ransomNote = \"aa\", magazine = \"aab\"",
+      "output": "true",
+      "explanation": null
+    }
+  ],
+  "constraints": [
+    "1 <= ransomNote.length, magazine.length <= 10^5",
+    "ransomNote and magazine consist of lowercase English letters."
+  ],
+  "followUp": null,
+  "hints": [],
+  "sampleTestCase": "\"a\"\n\"b\"",
+  "expectedOutput": null,
+  "languages": [
+    "Python3"
+  ]
+}
